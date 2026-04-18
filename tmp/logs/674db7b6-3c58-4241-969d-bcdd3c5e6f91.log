@@ -1,0 +1,7 @@
+[Terraform] (ephemeral) init project_default_env_prod
+fake init ok
+[Terraform] (ephemeral) plan
+fake plan ok
+[Terraform] (ephemeral) apply
+fake apply ok
+{"preview_url":{"value":"https://example-preview.dev"}}
